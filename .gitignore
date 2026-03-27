@@ -1,0 +1,70 @@
+# Fichiers sensibles
+
+.env
+*.env
+
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environnements virtuels
+
+venv/
+env/
+ENV/
+.venv/
+
+# Flask / instance
+
+instance/
+.webassets-cache
+
+# Fichiers générés (ex: graph)
+
+static/*.png
+static/*.jpg
+static/*.jpeg
+
+# Logs
+
+*.log
+
+# IDE / Editeurs
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Packages
+
+*.egg-info/
+dist/
+build/
+
+# Jupyter / cache
+
+.ipynb_checkpoints/
+
+# Config locales
+
+*.sqlite3
+*.db
+
+# Docker (si jamais tu ajoutes plus tard)
+
+docker-compose.override.yml
+
+# Certificats / clés
+
+*.pem
+*.key
+*.crt
